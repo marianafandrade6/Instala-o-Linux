@@ -1,59 +1,59 @@
-**-COMO INSTALAR O FEDORA LINUX**
+## 🚀 Manual de Instalação
 
-**1º:** Acesse o site https://fedoraproject.org/ e procure pelo Sistema de desktop Linux, assim como na imagem abaixo: 
-<img width="1889" height="937" alt="Captura de tela 2026-04-15 095222" src="https://github.com/user-attachments/assets/9a8f2864-4730-4de3-a7f8-c0f1e0235c4f" />
+### 1. Criação da Máquina Virtual (VM)
+1. Abra o VirtualBox e clique em **Novo**.
+2. Defina o nome da VM, a pasta de destino e selecione a ISO baixada.
+3. No hardware, reserve ao menos **2048 MB** de RAM e **2 CPUs**.
 
+<img width="954" height="542" alt="image" src="https://github.com/user-attachments/assets/e37d870c-1b14-454e-8371-7566c960e6c9" />
 
-**2º:** Quando encontrar, você clica em "Baixe Agora", para ter o arquivo em seu computador. 
+> *Legenda: Configuração inicial de nome e recursos da máquina.*
 
+### 2. Configurações de Armazenamento
+Para garantir que a VM inicie pelo "instalador":
+1. Vá em `Configurações > Armazenamento`.
+2. Verifique se o arquivo `.iso` está montado na unidade de CD/DVD.
 
-**3º:** Enquanto o arquivo abaixa, você vai abrir o VirtualBox e seguir o passo a passo das imagens abaixo:
-<img width="954" height="542" alt="image" src="https://github.com/user-attachments/assets/6a71b5b9-dbaa-48cf-87b9-70766153313d" />
+<img width="769" height="478" alt="image" src="https://github.com/user-attachments/assets/26048e24-8bf4-462f-a966-2566defb10ab" />
 
-*Aqui você vai apenas colocar o nome do trabalho* 
-<img width="774" height="373" alt="image" src="https://github.com/user-attachments/assets/b67689a7-3378-47d3-a0ce-a9271cfbfb2f" />
-
-
-*Nesse irá ajustar o tanto de memória base e de processadores*
-<img width="775" height="367" alt="image" src="https://github.com/user-attachments/assets/b22db1d8-e941-4adc-9915-e84b547646f4" />
-
-
-*Ajustar o Tamanho do Disco*
-
-<img width="512" height="242" alt="image" src="https://github.com/user-attachments/assets/51c2f7c2-9ff2-45f6-995b-599a8bd4c765" />
-
-
-*Agora só finalizar essa parte*
-
-<img width="512" height="247" alt="image" src="https://github.com/user-attachments/assets/2db7e1f0-7fac-463b-ae65-8e8a288f21e1" />
+<img width="948" height="196" alt="image" src="https://github.com/user-attachments/assets/8f04f1a1-841f-421f-966f-1d91d6e0440d" />
 
 
 
+### 3. O Processo de Instalação do OS
+1. Clique em **Iniciar**.
+2. Escolha o idioma e o layout do teclado.
+3. Selecione **Instalação Normal** e a opção **"Apagar disco e instalar o Ubuntu"** (Lembrando que isso afeta apenas o disco virtual).
+4. Defina seu fuso horário e crie seu usuário.0
 
-**4º:** Após fazer isso, vai abrir a seguinte tela em seu computador e você irá fazer como está na imagem, abrir as configurações: 
-
-<img width="512" height="290" alt="image" src="https://github.com/user-attachments/assets/0a915b4f-77dc-4ff0-b6f7-e10a7bbb1d61" />
-
-
-**5º:** Depois de abrir as configurações, clique em "Armazenamento" e depois na onde está circulado igual na figura abaixo:
-
-<img width="512" height="318" alt="image" src="https://github.com/user-attachments/assets/426b4092-dd5e-43b8-9291-e755734ccdff" />
+<img width="959" height="649" alt="image" src="https://github.com/user-attachments/assets/6b3ef8fd-a12d-400a-b4ed-6ed1aeb3ca41" />
 
 
-**6º:** Vai abrir essa tela, clique em "Acrescentar":
+### 4. Pós-Instalação: Guest Additions
+Para habilitar tela cheia e área de transferência compartilhada:
+1. No menu superior da janela da VM, vá em `Dispositivos > Inserir Imagem de CD dos Adicionais de Convidado`.
+2. Siga as instruções no terminal e reinicie a máquina.
 
-<img width="512" height="69" alt="image" src="https://github.com/user-attachments/assets/cf40dde0-3e3e-477e-8b36-e491e3ba53d9" />
+---
+
+## 🖥️ Resultado Final
+Após o reboot, o sistema estará pronto para uso.
+
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/c05998c7-98b0-4bb5-ae20-cfc0f04e0e39" />
 
 
-**7º:** Logo após, já vai abrir os arquivos e você vai abrir esse que vai aparecer:
 
-<img width="512" height="106" alt="image" src="https://github.com/user-attachments/assets/09a6cbf3-d953-4fdb-af3c-b287bb44164b" />
+.
+.
+.
+.
+.
+.
+.
+.
 
 
-**8º:** Já irá direcionar direto ao arquivo, aquele mesmo que abaixamos no começo, quando a essa tela aparecer, apenas clique em iniciar que vai aparecer uma outra tela e clique no azul, onde está escrito "Install Fedora Linux...":
 
-<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/9089b5f8-42b9-4b33-afa0-1af12797083e" />
 
-<img width="512" height="416" alt="image" src="https://github.com/user-attachments/assets/643e0935-bb9b-4261-b552-dd4fd41000ca" />
 
-**9º:**
+
